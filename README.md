@@ -2,37 +2,45 @@
 
 Collaborative Academic Information System (CAIS) adalah aplikasi informasi akademik sederhana berbasis web. CAIS memiliki halaman beranda, login, dashboard ringkasan akademik, dan data mahasiswa. Proyek ini dikerjakan bersama sebagai UTS Praktikum Collaborative Computing, Kelas SI C, Universitas Binaniaga Indonesia.
 
-Status proyek: Repository dan beranda sudah siap, halaman login sudah selesai dibuat, modul anggota lain sedang diintegrasikan.
+Status proyek: Selesai, semua modul sudah diintegrasikan ke main.
 
-## Anggota dan Pembagian Modul
+## Fitur
 
-| Nama | Peran | Modul | Branch |
-|---|---|---|---|
-| Riandy Fauzi | Ketua tim, integrator, dokumentasi | Beranda, navigasi, style dan script bersama, README | main |
-| Dinda Tarwiyah | Frontend developer | Halaman login | feature-login |
-| Ahmad Umar Shydik | Frontend developer | Data mahasiswa | feature-mahasiswa |
-| Suci Aura Puspitasari | Frontend developer | Dashboard | feature-dashboard |
+1. Beranda dengan judul aplikasi dan navigasi ke semua halaman.
+2. Login dengan validasi email dan password (field kosong, format email, panjang password) serta akun contoh `admin@cais.ac.id` / `admin123`.
+3. Dashboard berisi ringkasan informasi akademik: jumlah mahasiswa, mata kuliah semester ini, jadwal hari ini, rata-rata IPK, jadwal kuliah, dan pengumuman.
+4. Data mahasiswa berupa tabel lima data contoh dengan pencarian berdasarkan nama atau NIM.
+
+## Anggota dan Kontribusi
+
+| Nama | NIM | Peran | Modul | Branch | Kontribusi |
+|---|---|---|---|---|---|
+| Riandy Fauzi | 11523022 | Ketua tim, integrator, dokumentasi | Beranda, navigasi, style dan script bersama, README | main, update-readme | [Commit](https://github.com/aplikasi-akademik-sic/UTS-CAIS-SIC-DUAR/commits?author=RiandyFauzi), review dan merge semua Pull Request, penyelesaian merge conflict |
+| Dinda Tarwiyah | 11523006 | Frontend developer | Halaman login | feature-login | [Commit](https://github.com/aplikasi-akademik-sic/UTS-CAIS-SIC-DUAR/commits?author=dinda311), [PR #3](https://github.com/aplikasi-akademik-sic/UTS-CAIS-SIC-DUAR/pull/3), reviewer PR #1 |
+| Ahmad Umar Shydik | 11523003 | Frontend developer, pengelola workspace Trello | Data mahasiswa | feature-mahasiswa | [Commit](https://github.com/aplikasi-akademik-sic/UTS-CAIS-SIC-DUAR/commits?author=umrshydik), [PR #1](https://github.com/aplikasi-akademik-sic/UTS-CAIS-SIC-DUAR/pull/1), reviewer PR #3 dan PR #4 |
+| Suci Aura Puspitasari | 11523019 | Frontend developer | Dashboard | feature-dashboard | [Commit](https://github.com/aplikasi-akademik-sic/UTS-CAIS-SIC-DUAR/commits?author=Aura0402), [PR #4](https://github.com/aplikasi-akademik-sic/UTS-CAIS-SIC-DUAR/pull/4), reviewer PR #1 dan PR #3 |
 
 ## Struktur Folder
 
 ```
 UTS-CAIS-SIC-DUAR/
-├── index.html          Beranda dan navigasi utama
+├── index.html            Beranda dan navigasi utama
 ├── css/
-│   └── style.css       Style bersama semua halaman
+│   ├── style.css         Style bersama semua halaman
+│   ├── login.css         Style halaman login
+│   ├── dashboard.css     Style halaman dashboard
+│   └── mahasiswa.css     Style halaman data mahasiswa
 ├── js/
-│   └── main.js         Script bersama (menu aktif, menu layar kecil)
-├── pages/              Halaman modul (login, dashboard, data mahasiswa)
+│   ├── main.js           Script bersama (menu aktif, menu layar kecil)
+│   ├── login.js          Validasi form login
+│   ├── dashboard.js      Data dan tampilan dashboard
+│   └── mahasiswa.js      Tabel dan pencarian data mahasiswa
+├── pages/
+│   ├── login.html
+│   ├── dashboard.html
+│   └── mahasiswa.html
 └── README.md
 ```
-
-Setiap modul menambahkan file sendiri tanpa mengubah file milik anggota lain:
-
-| Modul | HTML | CSS | JavaScript |
-|---|---|---|---|
-| Login | pages/login.html | css/login.css | js/login.js |
-| Dashboard | pages/dashboard.html | css/dashboard.css | js/dashboard.js |
-| Data mahasiswa | pages/mahasiswa.html | css/mahasiswa.css | js/mahasiswa.js |
 
 ## Cara Menjalankan
 
@@ -48,21 +56,36 @@ Aplikasi tidak memerlukan instalasi atau server khusus karena hanya memakai HTML
 
 ## Workspace dan Pembagian Tugas
 
-Pekerjaan dikelola di Trello: https://trello.com/b/X8wMxhWR/uts-cais-dara
+Pekerjaan dikelola di Trello: https://trello.com/b/X8wMxhWR
 
 | Tugas | Penanggung jawab | Status |
 |---|---|---|
 | Struktur halaman, beranda, dan navigasi | Riandy Fauzi | Done |
-| Halaman login | Dinda Tarwiyah | To Do |
-| Dashboard | Suci Aura Puspitasari | To Do |
-| Modul data mahasiswa | Ahmad Umar Shydik | To Do |
-| Integrasi modul dan dokumentasi | Riandy Fauzi | To Do |
+| Halaman login | Dinda Tarwiyah | Done |
+| Dashboard | Suci Aura Puspitasari | Done |
+| Modul data mahasiswa | Ahmad Umar Shydik | Done |
+| Integrasi modul dan dokumentasi | Riandy Fauzi | Done |
 
 ## Aturan Komunikasi Tim
 
 1. Koordinasi harian lewat grup WhatsApp kelompok; keputusan penting dicatat di kartu tugas Trello.
 2. Setiap anggota memperbarui status tugasnya sendiri (To Do, In Progress, Done) setiap ada kemajuan.
-3. Setiap anggota bekerja di branch masing-masing dan tidak push langsung ke main. Penggabungan ke main dilakukan oleh integrator.
+3. Setiap anggota bekerja di branch masing-masing dan tidak push langsung ke main. Branch main dilindungi: perubahan hanya masuk melalui Pull Request dengan minimal satu approval.
 4. Perubahan pada file bersama (index.html, css/style.css, js/main.js, README.md) dikabarkan di grup sebelum dikerjakan.
-5. Pesan commit ditulis jelas dalam bahasa Indonesia, misalnya "Tambah form login" atau "Perbaiki validasi email".
+5. Pesan commit ditulis jelas dalam bahasa Indonesia.
 6. Pull Request harus di-review minimal oleh satu anggota lain sebelum di-merge.
+
+## Alur Kolaborasi melalui GitHub
+
+1. Riandy membuat repository, struktur folder, beranda, navigasi, serta style dan script bersama, lalu menambahkan anggota sebagai collaborator.
+2. Setiap anggota membuat branch fitur sendiri, mengerjakan modulnya, lalu push dan membuka Pull Request ke main.
+3. Pull Request yang sudah di-merge:
+
+| PR | Branch | Pembuat | Review | Hasil |
+|---|---|---|---|---|
+| [#1](https://github.com/aplikasi-akademik-sic/UTS-CAIS-SIC-DUAR/pull/1) Tambah halaman data mahasiswa | feature-mahasiswa | Ahmad Umar Shydik | Dinda dan Suci memberi komentar (pencarian NIM dan penamaan), Umar memperbaiki, Riandy approve | Merged |
+| [#2](https://github.com/aplikasi-akademik-sic/UTS-CAIS-SIC-DUAR/pull/2) Perbarui status proyek di README | update-readme | Riandy Fauzi | Merge oleh integrator | Merged |
+| [#3](https://github.com/aplikasi-akademik-sic/UTS-CAIS-SIC-DUAR/pull/3) Feature login | feature-login | Dinda Tarwiyah | Approve oleh Suci dan Umar, merge conflict README diselesaikan | Merged |
+| [#4](https://github.com/aplikasi-akademik-sic/UTS-CAIS-SIC-DUAR/pull/4) Tambah halaman dashboard | feature-dashboard | Suci Aura Puspitasari | Approve oleh Riandy, Dinda, dan Umar | Merged |
+
+4. Simulasi merge conflict: branch update-readme (Riandy) dan feature-login (Dinda) sama-sama mengubah baris status proyek di README.md. Setelah PR #2 di-merge, PR #3 mengalami conflict. Conflict diselesaikan dengan menggabungkan maksud kedua perubahan menjadi satu baris status, menghapus penanda conflict, lalu menyimpan hasilnya pada commit `0068fef`.
