@@ -1,0 +1,41 @@
+/* Style khusus halaman data mahasiswa */
+
+.toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 14px;
+}
+
+.input-cari {
+  width: 100%;
+  max-width: 320px;
+  padding: 9px 10px;
+  border: 1px solid #bcccdc;
+  border-radius: 4px;
+  font-size: 15px;
+}
+
+.jumlah-data {
+  color: #52606d;
+  font-size: 14px;
+  white-space: nowrap;
+}
+
+.tabel-wrapper {
+  overflow-x: auto;
+}
+
+.table tbody tr:nth-child(even) {
+  background-color: #f8fafc;
+}
+
+.table td.kolom-tengah {
+  text-align: center;
+}
+
+.baris-kosong {
+  text-align: center;
+  color: #52606d;
+}
