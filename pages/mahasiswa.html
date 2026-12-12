@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Data Mahasiswa | CAIS</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/mahasiswa.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="../index.html" class="brand">CAIS</a>
+      <button class="nav-toggle" type="button" aria-label="Buka menu">Menu</button>
+      <nav class="nav">
+        <a href="../index.html">Beranda</a>
+        <a href="login.html">Login</a>
+        <a href="dashboard.html">Dashboard</a>
+        <a href="mahasiswa.html">Data Mahasiswa</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <h1 class="page-title">Data Mahasiswa</h1>
+    <p class="page-subtitle">Daftar mahasiswa aktif beserta NIM, program studi, dan semester.</p>
+
+    <div class="toolbar">
+      <input type="text" id="input-cari" class="input-cari" placeholder="Cari nama atau NIM...">
+      <span class="jumlah-data" id="jumlah-data"></span>
+    </div>
+
+    <div class="tabel-wrapper">
+      <table class="table" id="tabel-mahasiswa">
+        <thead>
+          <tr>
+            <th>No</th>
+            <th>NIM</th>
+            <th>Nama</th>
+            <th>Program Studi</th>
+            <th>Semester</th>
+          </tr>
+        </thead>
+        <tbody id="isi-tabel"></tbody>
+      </table>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; <span id="tahun"></span> CAIS - Collaborative Computing, Kelas SI C</p>
+    </div>
+  </footer>
+
+  <script src="../js/main.js"></script>
+  <script src="../js/mahasiswa.js"></script>
+</body>
+</html>
