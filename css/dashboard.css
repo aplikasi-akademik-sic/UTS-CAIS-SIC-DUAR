@@ -1,0 +1,53 @@
+/* Style khusus halaman dashboard */
+
+.ringkasan-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 16px;
+    margin-bottom: 20px;
+  }
+  
+  .kartu-ringkasan {
+    padding: 18px 20px;
+  }
+  
+  .label-ringkasan {
+    margin: 0;
+    color: #52606d;
+    font-size: 14px;
+  }
+  
+  .angka-ringkasan {
+    margin: 6px 0 0;
+    font-size: 30px;
+    font-weight: bold;
+    color: #1d5fa8;
+  }
+  
+  .dashboard-bawah {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 16px;
+  }
+  
+  .daftar-pengumuman {
+    margin: 0;
+    padding-left: 18px;
+  }
+  
+  .daftar-pengumuman li {
+    margin-bottom: 10px;
+  }
+  
+  .tanggal-pengumuman {
+    display: block;
+    color: #52606d;
+    font-size: 13px;
+  }
+  
+  @media (max-width: 640px) {
+    .dashboard-bawah {
+      grid-template-columns: 1fr;
+    }
+  }
+  
