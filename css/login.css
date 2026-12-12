@@ -1,0 +1,63 @@
+/* Style khusus halaman login */
+
+.login-wrapper {
+  display: flex;
+  justify-content: center;
+  padding: 40px 0;
+}
+
+.login-card {
+  width: 100%;
+  max-width: 400px;
+  padding: 28px;
+}
+
+.login-title {
+  margin: 0 0 4px;
+  font-size: 24px;
+}
+
+.login-subtitle {
+  margin: 0 0 20px;
+  color: #52606d;
+}
+
+.password-field {
+  display: flex;
+  gap: 8px;
+}
+
+.password-field input {
+  flex: 1;
+}
+
+.btn-lihat {
+  background-color: #eef2f7;
+  border: 1px solid #bcccdc;
+  border-radius: 4px;
+  padding: 0 12px;
+  cursor: pointer;
+}
+
+.btn-block {
+  width: 100%;
+  margin-top: 6px;
+}
+
+.form-group input.input-error {
+  border-color: #c0392b;
+}
+
+.pesan-login {
+  min-height: 20px;
+  margin: 12px 0 0;
+  text-align: center;
+}
+
+.akun-contoh {
+  margin: 16px 0 0;
+  padding-top: 12px;
+  border-top: 1px solid #d9e2ec;
+  font-size: 13px;
+  color: #52606d;
+}
