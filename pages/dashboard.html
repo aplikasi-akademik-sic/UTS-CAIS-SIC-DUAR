@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dashboard | CAIS</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/dashboard.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="../index.html" class="brand">CAIS</a>
+      <button class="nav-toggle" type="button" aria-label="Buka menu">Menu</button>
+      <nav class="nav">
+        <a href="../index.html">Beranda</a>
+        <a href="login.html">Login</a>
+        <a href="dashboard.html">Dashboard</a>
+        <a href="mahasiswa.html">Data Mahasiswa</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <h1 class="page-title">Dashboard Akademik</h1>
+    <p class="page-subtitle">Ringkasan informasi akademik semester ganjil 2026/2027.</p>
+
+    <section class="ringkasan-grid">
+      <div class="card kartu-ringkasan">
+        <p class="label-ringkasan">Jumlah Mahasiswa</p>
+        <p class="angka-ringkasan" id="jumlah-mahasiswa">-</p>
+      </div>
+      <div class="card kartu-ringkasan">
+        <p class="label-ringkasan">Mata Kuliah Semester Ini</p>
+        <p class="angka-ringkasan" id="jumlah-mata-kuliah">-</p>
+      </div>
+      <div class="card kartu-ringkasan">
+        <p class="label-ringkasan">Jadwal Hari Ini</p>
+        <p class="angka-ringkasan" id="jumlah-jadwal">-</p>
+      </div>
+      <div class="card kartu-ringkasan">
+        <p class="label-ringkasan">Rata-rata IPK</p>
+        <p class="angka-ringkasan" id="rata-rata-ipk">-</p>
+      </div>
+    </section>
+
+    <section class="dashboard-bawah">
+      <div class="card">
+        <h2>Jadwal Kuliah Hari Ini</h2>
+        <table class="table">
+          <thead>
+            <tr>
+              <th>Jam</th>
+              <th>Mata Kuliah</th>
+              <th>Ruang</th>
+            </tr>
+          </thead>
+          <tbody id="isi-jadwal"></tbody>
+        </table>
+      </div>
+
+      <div class="card">
+        <h2>Pengumuman</h2>
+        <ul class="daftar-pengumuman" id="daftar-pengumuman"></ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; <span id="tahun"></span> CAIS - Collaborative Computing, Kelas SI C</p>
+    </div>
+  </footer>
+
+  <script src="../js/main.js"></script>
+  <script src="../js/dashboard.js"></script>
+</body>
+</html>
