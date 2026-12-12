@@ -2,7 +2,7 @@
 
 Collaborative Academic Information System (CAIS) adalah aplikasi informasi akademik sederhana berbasis web. CAIS memiliki halaman beranda, login, dashboard ringkasan akademik, dan data mahasiswa. Proyek ini dikerjakan bersama sebagai UTS Praktikum Collaborative Computing, Kelas SI C, Universitas Binaniaga Indonesia.
 
-Status proyek: Tahap awal, struktur folder dan halaman beranda sudah dibuat.
+Status proyek: Repository dan beranda sudah siap, modul anggota sedang dikerjakan.
 
 ## Anggota dan Pembagian Modul
 
