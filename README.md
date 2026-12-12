@@ -1,4 +1,4 @@
-# UTS-CAIS-SIC-DURA
+# UTS-CAIS-SIC-DUAR
 
 Collaborative Academic Information System (CAIS) adalah aplikasi informasi akademik sederhana berbasis web. CAIS memiliki halaman beranda, login, dashboard ringkasan akademik, dan data mahasiswa. Proyek ini dikerjakan bersama sebagai UTS Praktikum Collaborative Computing, Kelas SI C, Universitas Binaniaga Indonesia.
 
@@ -16,7 +16,7 @@ Status proyek: Tahap awal, struktur folder dan halaman beranda sudah dibuat.
 ## Struktur Folder
 
 ```
-UTS-CAIS-SIC-DURA/
+UTS-CAIS-SIC-DUAR/
 ├── index.html          Beranda dan navigasi utama
 ├── css/
 │   └── style.css       Style bersama semua halaman
@@ -38,7 +38,7 @@ Setiap modul menambahkan file sendiri tanpa mengubah file milik anggota lain:
 
 1. Clone repository:
    ```
-   git clone https://github.com/aplikasi-akademik-sic/UTS-CAIS-SIC-DURA.git
+   git clone https://github.com/aplikasi-akademik-sic/UTS-CAIS-SIC-DUAR.git
    ```
 2. Buka folder proyek di Visual Studio Code.
 3. Buka `index.html` di browser, atau klik kanan `index.html` lalu pilih Open with Live Server.
@@ -52,7 +52,7 @@ Pekerjaan dikelola di Trello: https://trello.com/b/X8wMxhWR/uts-cais-dara
 
 | Tugas | Penanggung jawab | Status |
 |---|---|---|
-| Struktur halaman, beranda, dan navigasi | Riandy Fauzi | In Progress |
+| Struktur halaman, beranda, dan navigasi | Riandy Fauzi | Done |
 | Halaman login | Dinda Tarwiyah | To Do |
 | Dashboard | Suci Aura Puspitasari | To Do |
 | Modul data mahasiswa | Ahmad Umar Shydik | To Do |
