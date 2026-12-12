@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Beranda | CAIS</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand">CAIS</a>
+      <button class="nav-toggle" type="button" aria-label="Buka menu">Menu</button>
+      <nav class="nav">
+        <a href="index.html">Beranda</a>
+        <a href="pages/login.html">Login</a>
+        <a href="pages/dashboard.html">Dashboard</a>
+        <a href="pages/mahasiswa.html">Data Mahasiswa</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <h1>Collaborative Academic Information System</h1>
+      <p>Sistem informasi akademik sederhana untuk mengelola login pengguna, ringkasan akademik, dan data mahasiswa. Dikembangkan bersama oleh tim melalui GitHub.</p>
+      <a href="pages/login.html" class="btn">Masuk ke CAIS</a>
+    </section>
+
+    <section class="menu-grid">
+      <a href="pages/login.html" class="card card-link">
+        <h2>Login</h2>
+        <p>Masuk ke sistem dengan email dan password.</p>
+      </a>
+      <a href="pages/dashboard.html" class="card card-link">
+        <h2>Dashboard</h2>
+        <p>Ringkasan informasi akademik: jumlah mahasiswa, mata kuliah, dan jadwal.</p>
+      </a>
+      <a href="pages/mahasiswa.html" class="card card-link">
+        <h2>Data Mahasiswa</h2>
+        <p>Daftar mahasiswa beserta NIM, program studi, dan semester.</p>
+      </a>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; <span id="tahun"></span> CAIS - Collaborative Computing, Kelas SI C</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

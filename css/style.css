@@ -1,0 +1,220 @@
+/* Style bersama untuk semua halaman CAIS.
+   Style khusus modul ditulis di file CSS masing-masing (login.css, dashboard.css, mahasiswa.css). */
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  color: #1f2933;
+  background-color: #f4f6f8;
+  line-height: 1.5;
+}
+
+a {
+  color: #1d5fa8;
+}
+
+.container {
+  width: 100%;
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* Header dan navigasi */
+.site-header {
+  background-color: #1d5fa8;
+  color: #ffffff;
+}
+
+.header-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 60px;
+}
+
+.brand {
+  color: #ffffff;
+  font-size: 22px;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.nav {
+  display: flex;
+  gap: 4px;
+}
+
+.nav a {
+  color: #ffffff;
+  text-decoration: none;
+  padding: 8px 12px;
+  border-radius: 4px;
+}
+
+.nav a:hover,
+.nav a.active {
+  background-color: rgba(255, 255, 255, 0.2);
+}
+
+.nav-toggle {
+  display: none;
+  background: none;
+  border: 1px solid #ffffff;
+  color: #ffffff;
+  padding: 6px 10px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+/* Judul halaman */
+.page-title {
+  margin: 28px 0 8px;
+}
+
+.page-subtitle {
+  margin: 0 0 20px;
+  color: #52606d;
+}
+
+/* Beranda */
+.hero {
+  background-color: #ffffff;
+  border-radius: 8px;
+  padding: 40px 32px;
+  margin: 28px 0 20px;
+}
+
+.hero h1 {
+  margin-top: 0;
+}
+
+.menu-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 16px;
+  margin-bottom: 32px;
+}
+
+/* Komponen umum */
+.card {
+  background-color: #ffffff;
+  border: 1px solid #d9e2ec;
+  border-radius: 8px;
+  padding: 20px;
+}
+
+.card h2 {
+  margin-top: 0;
+  font-size: 20px;
+}
+
+.card-link {
+  color: inherit;
+  text-decoration: none;
+}
+
+.card-link:hover {
+  border-color: #1d5fa8;
+}
+
+.btn {
+  display: inline-block;
+  background-color: #1d5fa8;
+  color: #ffffff;
+  border: none;
+  border-radius: 4px;
+  padding: 10px 18px;
+  font-size: 15px;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.btn:hover {
+  background-color: #174d88;
+}
+
+.form-group {
+  margin-bottom: 14px;
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 4px;
+  font-weight: bold;
+}
+
+.form-group input,
+.form-group select {
+  width: 100%;
+  padding: 9px 10px;
+  border: 1px solid #bcccdc;
+  border-radius: 4px;
+  font-size: 15px;
+}
+
+.pesan-error {
+  color: #c0392b;
+  font-size: 14px;
+}
+
+.pesan-sukses {
+  color: #1e7e34;
+  font-size: 14px;
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: #ffffff;
+}
+
+.table th,
+.table td {
+  border: 1px solid #d9e2ec;
+  padding: 10px;
+  text-align: left;
+}
+
+.table th {
+  background-color: #eef2f7;
+}
+
+/* Footer */
+.site-footer {
+  margin-top: 40px;
+  padding: 20px 0;
+  color: #52606d;
+  font-size: 14px;
+  border-top: 1px solid #d9e2ec;
+}
+
+/* Tampilan layar kecil */
+@media (max-width: 640px) {
+  .nav-toggle {
+    display: block;
+  }
+
+  .nav {
+    display: none;
+    position: absolute;
+    top: 60px;
+    left: 0;
+    right: 0;
+    flex-direction: column;
+    background-color: #1d5fa8;
+    padding: 8px 20px;
+  }
+
+  .nav.open {
+    display: flex;
+  }
+
+  .hero {
+    padding: 28px 20px;
+  }
+}
